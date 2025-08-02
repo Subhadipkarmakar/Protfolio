@@ -1,0 +1,23 @@
+PLACEHOLDER IMAGES NEEDED:
+
+Please add the following images to this directory:
+
+1. hero-portrait.jpg (500x600px) - Your professional portrait
+2. about-workspace.jpg (600x400px) - Your workspace setup
+3. project-showcase.jpg (800x400px) - Project showcase banner
+4. hotel-listing.jpg (600x400px) - Hotel listing project screenshot
+5. weather-app.jpg (600x400px) - Weather app screenshot
+
+For now, you can use placeholder images from:
+- https://picsum.photos/ (for temporary placeholders)
+- https://unsplash.com/ (for high-quality stock photos)
+- Take your own photos and screenshots
+
+Example URLs for temporary placeholders:
+- Hero portrait: https://picsum.photos/500/600?random=1
+- Workspace: https://picsum.photos/600/400?random=2
+- Project showcase: https://picsum.photos/800/400?random=3
+- Hotel listing: https://picsum.photos/600/400?random=4
+- Weather app: https://picsum.photos/600/400?random=5
+
+Remember to replace these with your actual images for the final version!

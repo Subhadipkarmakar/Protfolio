@@ -1,0 +1,44 @@
+{
+  "name": "subhadip-karmakar-portfolio",
+  "version": "1.0.0",
+  "description": "Modern, minimalist portfolio website for Subhadip Karmakar - Full-Stack Web Developer",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server . -p 3000 -o",
+    "build": "echo 'No build process needed for static site'",
+    "deploy": "echo 'Deploy to your preferred hosting platform'",
+    "lint": "echo 'Add linting tools if needed'"
+  },
+  "keywords": [
+    "portfolio",
+    "web-developer",
+    "full-stack",
+    "javascript",
+    "html",
+    "css",
+    "responsive",
+    "modern"
+  ],
+  "author": {
+    "name": "Subhadip Karmakar",
+    "email": "karmakarsubhadip59@gmail.com",
+    "url": "https://github.com/subhadipkarmakar"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/subhadipkarmakar/portfolio"
+  },
+  "bugs": {
+    "url": "https://github.com/subhadipkarmakar/portfolio/issues"
+  },
+  "homepage": "https://subhadipkarmakar.github.io/portfolio",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}

@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Subhadip Karmakar - Full-Stack Web Developer | Tech Enthusiast | Cybersecurity Aware">
+    <meta name="keywords" content="Full-Stack Developer, Web Developer, JavaScript, Node.js, MongoDB, Cybersecurity">
+    <meta name="author" content="Subhadip Karmakar">
+    
+    <title>Subhadip Karmakar | Full-Stack Web Developer</title>
+    
+    <!-- Preconnect to Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Google Fonts - Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- EmailJS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+</head>
+<body>
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+    
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+    
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="nav__brand">
+                <a href="#home" class="nav__logo">SK</a>
+            </div>
+            
+            <div class="nav__menu" id="navMenu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#home" class="nav__link active">Home</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#about" class="nav__link">About</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#projects" class="nav__link">Projects</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#experience" class="nav__link">Experience</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contact" class="nav__link">Contact</a>
+                    </li>
+                </ul>
+                
+                <div class="nav__social">
+                    <a href="https://github.com/subhadipkarmakar" target="_blank" rel="noopener noreferrer" class="nav__social-link">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/subhadip-karmakar-454446244/" target="_blank" rel="noopener noreferrer" class="nav__social-link">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="nav__actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                
+                <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero section" id="home">
+            <div class="hero__container container">
+                <div class="hero__content">
+                    <div class="hero__text">
+                        <h1 class="hero__title">
+                            <span class="hero__name">Subhadip Karmakar</span>
+                            <span class="hero__role">Full-Stack Web Developer</span>
+                            <span class="hero__subtitle">Tech Enthusiast | Cybersecurity Aware</span>
+                        </h1>
+                        
+                        <p class="hero__description">
+                            Crafting Secure, Scalable Web Apps | B.Tech IT | Passionate about solving real-world problems with code
+                        </p>
+                        
+                        <div class="hero__buttons">
+                            <a href="#projects" class="btn btn--primary">
+                                <span>View My Work</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <a href="#contact" class="btn btn--secondary">
+                                <span>Get In Touch</span>
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                        </div>
+                        
+                        <div class="hero__stats">
+                            <div class="hero__stat">
+                                <span class="hero__stat-number">2+</span>
+                                <span class="hero__stat-label">Years Learning</span>
+                            </div>
+                            <div class="hero__stat">
+                                <span class="hero__stat-number">10+</span>
+                                <span class="hero__stat-label">Projects Built</span>
+                            </div>
+                            <div class="hero__stat">
+                                <span class="hero__stat-number">5+</span>
+                                <span class="hero__stat-label">Technologies</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="hero__image">
+                        <div class="hero__image-container">
+                            <img src="assets/images/hero-portrait.jpg" alt="Subhadip Karmakar" class="hero__img" loading="lazy">
+                            <div class="hero__image-overlay"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero__scroll">
+                    <a href="#about" class="hero__scroll-link">
+                        <span>Scroll Down</span>
+                        <i class="fas fa-arrow-down"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Floating Particles -->
+            <div class="particles" id="particles"></div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <div class="about__container container">
+                <div class="section__header">
+                    <span class="section__subtitle">Get to know me</span>
+                    <h2 class="section__title">About Me</h2>
+                </div>
+                
+                <div class="about__content">
+                    <div class="about__text">
+                        <p class="about__description">
+                            I am a dedicated and detail-oriented Full-Stack Web Developer, with a strong foundation in Information Technology. I specialize in building secure and scalable web applications using modern stacks like Node.js, Express, and MongoDB. My passion lies in continuous learning, project-based exploration, and helping others in tech communities.
+                        </p>
+                        
+                        <div class="about__highlights">
+                            <div class="about__highlight">
+                                <i class="fas fa-code"></i>
+                                <span>Clean Code Advocate</span>
+                            </div>
+                            <div class="about__highlight">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>Security Focused</span>
+                            </div>
+                            <div class="about__highlight">
+                                <i class="fas fa-rocket"></i>
+                                <span>Performance Optimized</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about__image">
+                        <img src="assets/images/about-workspace.jpg" alt="Workspace" class="about__img" loading="lazy">
+                    </div>
+                </div>
+                
+                <div class="skills">
+                    <h3 class="skills__title">Technical Skills</h3>
+                    
+                    <div class="skills__container">
+                        <div class="skills__group">
+                            <h4 class="skills__group-title">
+                                <i class="fas fa-code"></i>
+                                Languages
+                            </h4>
+                            <div class="skills__list">
+                                <span class="skill__item">
+                                    <i class="fab fa-cuttlefish"></i>
+                                    C
+                                </span>
+                                <span class="skill__item">
+                                    <i class="fab fa-js-square"></i>
+                                    JavaScript
+                                </span>
+                                <span class="skill__item">
+                                    <i class="fab fa-java"></i>
+                                    Java
+                                </span>
+                                <span class="skill__item">
+                                    <i class="fab fa-html5"></i>
+                                    HTML
+                                </span>
+                                <span class="skill__item">
+                                    <i class="fas fa-database"></i>
+                                    SQL
+                                </span>
+                            </div>
+                        </div>
+                        
+                        <div class="skills__group">
+                            <h4 class="skills__group-title">
+                                <i class="fas fa-layer-group"></i>
+                                Frameworks & Libraries
+                            </h4>
+                            <div class="skills__list">
+                                <span class="skill__item">
+                                    <i class="fab fa-css3-alt"></i>
+                                    CSS
+                                </span>
+                                <span class="skill__item">
+                                    <i class="fas fa-server"></i>
+                                    Express.js
+                                </span>
+                                <span class="skill__item">
+                                    <i class="fab fa-bootstrap"></i>
+                                    Bootstrap
+                                </span>
+                                <span class="skill__item">
+                                    <i class="fas fa-wind"></i>
+                                    Tailwind
+                                </span>
+                                <span class="skill__item">
+                                    <i class="fas fa-file-code"></i>
+                                    EJS
+                                </span>
+                                <span class="skill__item">
+                                    <i class="fab fa-node-js"></i>
+                                    Node.js
+                                </span>
+                            </div>
+                        </div>
+                        
+                        <div class="skills__group">
+                            <h4 class="skills__group-title">
+                                <i class="fas fa-database"></i>
+                                Databases
+                            </h4>
+                            <div class="skills__list">
+                                <span class="skill__item">
+                                    <i class="fas fa-leaf"></i>
+                                    MongoDB
+                                </span>
+                                <span class="skill__item">
+                                    <i class="fas fa-dolphin"></i>
+                                    MySQL
+                                </span>
+                            </div>
+                        </div>
+                        
+                        <div class="skills__group">
+                            <h4 class="skills__group-title">
+                                <i class="fas fa-tools"></i>
+                                Tools
+                            </h4>
+                            <div class="skills__list">
+                                <span class="skill__item">
+                                    <i class="fab fa-git-alt"></i>
+                                    Git
+                                </span>
+                                <span class="skill__item">
+                                    <i class="fab fa-github"></i>
+                                    GitHub
+                                </span>
+                                <span class="skill__item">
+                                    <i class="fas fa-code"></i>
+                                    VS Code
+                                </span>
+                                <span class="skill__item">
+                                    <i class="fab fa-microsoft"></i>
+                                    Microsoft Office
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects section" id="projects">
+            <div class="projects__container container">
+                <div class="section__header">
+                    <span class="section__subtitle">My Work</span>
+                    <h2 class="section__title">Featured Projects</h2>
+                </div>
+                
+                <div class="projects__showcase">
+                    <img src="assets/images/project-showcase.jpg" alt="Project Showcase" class="projects__showcase-img" loading="lazy">
+                </div>
+                
+                <div class="projects__grid">
+                    <article class="project__card">
+                        <div class="project__image">
+                            <img src="assets/images/hotel-listing.jpg" alt="Hotel Listing Website" loading="lazy">
+                            <div class="project__overlay">
+                                <div class="project__links">
+                                    <a href="https://wanderlust-2-wru2.onrender.com/listings" class="project__link" target="_blank" rel="noopener noreferrer">
+                                        <i class="fas fa-external-link-alt"></i>
+                                        <span>Live Demo</span>
+                                    </a>
+                                    <a href="https://github.com/subhadipkarmakar" class="project__link" target="_blank" rel="noopener noreferrer">
+                                        <i class="fab fa-github"></i>
+                                        <span>Code</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="project__content">
+                            <h3 class="project__title">Hotel Listing Website</h3>
+                            <p class="project__description">
+                                A comprehensive hotel booking platform with authentication, listing management, and booking system.
+                            </p>
+                            
+                            <div class="project__features">
+                                <span class="project__feature">Auth (Passport.js)</span>
+                                <span class="project__feature">Listings & Booking</span>
+                                <span class="project__feature">Email Integration</span>
+                                <span class="project__feature">Middleware Security</span>
+                                <span class="project__feature">RESTful API</span>
+                                <span class="project__feature">Reviews System</span>
+                            </div>
+                            
+                            <div class="project__tech">
+                                <span class="tech__item">Node.js</span>
+                                <span class="tech__item">Express</span>
+                                <span class="tech__item">MongoDB</span>
+                                <span class="tech__item">EJS</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <article class="project__card">
+                        <div class="project__image">
+                            <img src="assets/images/weather-app.jpg" alt="Weather App" loading="lazy">
+                            <div class="project__overlay">
+                                <div class="project__links">
+                                    <a href="https://weather-app-five-chi-47.vercel.app/" class="project__link" target="_blank" rel="noopener noreferrer">
+                                        <i class="fas fa-external-link-alt"></i>
+                                        <span>Live Demo</span>
+                                    </a>
+                                    <a href="https://github.com/subhadipkarmakar" class="project__link" target="_blank" rel="noopener noreferrer">
+                                        <i class="fab fa-github"></i>
+                                        <span>Code</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="project__content">
+                            <h3 class="project__title">Weather App</h3>
+                            <p class="project__description">
+                                A responsive weather application with 5-day forecast and comprehensive error handling.
+                            </p>
+                            
+                            <div class="project__features">
+                                <span class="project__feature">WeatherAPI Integration</span>
+                                <span class="project__feature">5-day Forecast</span>
+                                <span class="project__feature">Responsive UI</span>
+                                <span class="project__feature">Error Handling</span>
+                            </div>
+                            
+                            <div class="project__tech">
+                                <span class="tech__item">JavaScript</span>
+                                <span class="tech__item">HTML5</span>
+                                <span class="tech__item">CSS3</span>
+                                <span class="tech__item">API</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                
+                <div class="projects__cta">
+                    <p>Want to see more of my work?</p>
+                    <a href="https://github.com/subhadipkarmakar" class="btn btn--outline" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-github"></i>
+                        <span>View GitHub Profile</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section class="experience section" id="experience">
+            <div class="experience__container container">
+                <div class="section__header">
+                    <span class="section__subtitle">My Journey</span>
+                    <h2 class="section__title">Experience & Education</h2>
+                </div>
+                
+                <div class="experience__content">
+                    <div class="experience__academic">
+                        <h3 class="experience__title">Academic Focus</h3>
+                        <p class="experience__note">Currently building experience through coursework and projects</p>
+                        
+                        <div class="coursework">
+                            <h4 class="coursework__title">Key Coursework</h4>
+                            <div class="coursework__grid">
+                                <div class="course__item">
+                                    <i class="fas fa-code-branch"></i>
+                                    <span>Data Structures & Algorithms</span>
+                                </div>
+                                <div class="course__item">
+                                    <i class="fas fa-desktop"></i>
+                                    <span>Operating Systems</span>
+                                </div>
+                                <div class="course__item">
+                                    <i class="fas fa-database"></i>
+                                    <span>Database Management Systems</span>
+                                </div>
+                                <div class="course__item">
+                                    <i class="fas fa-network-wired"></i>
+                                    <span>Computer Networks</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="certifications">
+                        <h3 class="certifications__title">Certifications & Achievements</h3>
+                        
+                        <div class="certification__item">
+                            <div class="certification__icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <div class="certification__content">
+                                <h4 class="certification__name">Cisco Cybersecurity Essentials</h4>
+                                <p class="certification__date">March 2025</p>
+                                <p class="certification__description">
+                                    Comprehensive understanding of cybersecurity principles, threat landscape, and security best practices.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+            <div class="contact__container container">
+                <div class="section__header">
+                    <span class="section__subtitle">Get In Touch</span>
+                    <h2 class="section__title">Let's Work Together</h2>
+                </div>
+                
+                <div class="contact__content">
+                    <div class="contact__info">
+                        <div class="contact__item">
+                            <div class="contact__icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact__details">
+                                <h4>Email</h4>
+                                <a href="mailto:karmakarsubhadip59@gmail.com">karmakarsubhadip59@gmail.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact__item">
+                            <div class="contact__icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact__details">
+                                <h4>Phone</h4>
+                                <a href="tel:+919679640021">+91 9679640021</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact__social">
+                            <h4>Follow Me</h4>
+                            <div class="contact__social-links">
+                                <a href="https://github.com/subhadipkarmakar" target="_blank" rel="noopener noreferrer" class="contact__social-link">
+                                    <i class="fab fa-github"></i>
+                                    <span>GitHub</span>
+                                </a>
+                                <a href="https://www.linkedin.com/in/subhadip-karmakar-454446244/" target="_blank" rel="noopener noreferrer" class="contact__social-link">
+                                    <i class="fab fa-linkedin"></i>
+                                    <span>LinkedIn</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <form class="contact__form" id="contactForm">
+                        <div class="form__group">
+                            <input type="text" id="name" name="name" class="form__input" required>
+                            <label for="name" class="form__label">Your Name</label>
+                        </div>
+                        
+                        <div class="form__group">
+                            <input type="email" id="email" name="email" class="form__input" required>
+                            <label for="email" class="form__label">Your Email</label>
+                        </div>
+                        
+                        <div class="form__group">
+                            <input type="text" id="subject" name="subject" class="form__input" required>
+                            <label for="subject" class="form__label">Subject</label>
+                        </div>
+                        
+                        <div class="form__group">
+                            <textarea id="message" name="message" class="form__input form__textarea" required></textarea>
+                            <label for="message" class="form__label">Your Message</label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn--primary btn--full">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__container container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <h3 class="footer__title">Subhadip Karmakar</h3>
+                    <p class="footer__description">
+                        Full-Stack Web Developer passionate about creating secure and scalable web applications.
+                    </p>
+                </div>
+                
+                <div class="footer__links">
+                    <div class="footer__group">
+                        <h4 class="footer__group-title">Quick Links</h4>
+                        <ul class="footer__list">
+                            <li><a href="#home" class="footer__link">Home</a></li>
+                            <li><a href="#about" class="footer__link">About</a></li>
+                            <li><a href="#projects" class="footer__link">Projects</a></li>
+                            <li><a href="#contact" class="footer__link">Contact</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer__group">
+                        <h4 class="footer__group-title">Connect</h4>
+                        <div class="footer__social">
+                            <a href="https://github.com/subhadipkarmakar" target="_blank" rel="noopener noreferrer" class="footer__social-link">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/subhadip-karmakar-454446244/" target="_blank" rel="noopener noreferrer" class="footer__social-link">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p class="footer__copyright">
+                    &copy; 2024 Subhadip Karmakar. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Loading Screen -->
+    <div class="loading" id="loading">
+        <div class="loading__spinner"></div>
+        <p class="loading__text">Loading...</p>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/emailjs-config.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
